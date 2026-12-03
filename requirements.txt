@@ -1,0 +1,9 @@
+streamlit>=1.32.0
+openpyxl>=3.1.2
+pypdf>=4.0.0
+pdfplumber>=0.10.3
+pdfminer.six>=20221105
+pypdfium2>=4.26.0
+rapidocr-onnxruntime>=1.3.16
+pillow>=10.0.0
+pandas>=2.1.0
